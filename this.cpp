@@ -13,6 +13,6 @@ class buku {
 int main()
 {
     buku bukunya;
-    cout << bukunya.setget("Matematika");
+    cout << bukunya.setget("Fisika");
     return 0;
 }

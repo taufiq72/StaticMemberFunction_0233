@@ -15,6 +15,6 @@ mahasiswa::mahasiswa(int nim, string nama) {
 }
 
 int main(){
-    mahasiswa mhs(12345, "Pascal"); // memanggil constructor dengan parameter
+    mahasiswa mhs(12345, "Patrick"); // memanggil constructor dengan parameter
     return 0;
 }
